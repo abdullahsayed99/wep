@@ -1,0 +1,209 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #6dd5ed, #2193b0); /* تدرج لوني أزرق منعش */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    direction: rtl;
+    min-height: 100vh; /* عشان الخلفية تغطي كامل ارتفاع الصفحة */
+}
+
+header {
+    background-color: rgba(255, 255, 255, 0.95); /* خلفية بيضاء شفافة قليلاً */
+    color: #007bff;
+    padding: 30px;
+    text-align: center;
+    width: 90%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 2.8em;
+    color: #007bff;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+header nav ul li a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #0056b3;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.9); /* خلفية بيضاء شفافة */
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: right;
+}
+
+section h2 {
+    color: #28a745; /* لون أخضر جذاب */
+    margin-bottom: 25px;
+    border-bottom: 3px solid #d4edda;
+    padding-bottom: 15px;
+    font-size: 2.4em;
+}
+
+section p {
+    line-height: 1.7;
+    color: #555;
+    font-size: 1.15em;
+}
+
+.responsive-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+#gis-branches {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 30px;
+}
+
+.branch {
+    border: 1px solid #e0f7fa; /* حدود فاتحة */
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease-in-out;
+}
+
+.branch:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.branch-image {
+    width: 75%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.branch h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.6em;
+}
+
+#gis-links ul {
+    list-style: none;
+    padding: 0;
+    margin-right: 20px;
+}
+
+#gis-links ul li {
+    margin-bottom: 15px;
+}
+
+#gis-links ul li a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+#gis-links ul li a:hover {
+    color: #0056b3;
+}
+
+#gis-tables {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#gis-tables table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#gis-tables th, #gis-tables td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: right;
+}
+
+#gis-tables th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+    color: #28a745;
+}
+
+/* تنسيقات رابط موقعي الآخر */
+#my-website-link {
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+}
+
+#my-website-link h2 {
+    color: #17a2b8; /* لون أزرق سماوي مختلف */
+    margin-bottom: 20px;
+}
+
+.my-website-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #17a2b8; /* نفس لون العنوان */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+.my-website-button:hover {
+    background-color: #138496;
+}
+
+/* تنسيقات قائمة التسجيل */
+#signup-form {
+    background-color: #f9f9f9;
+    padding: 30px;
+    margin:
